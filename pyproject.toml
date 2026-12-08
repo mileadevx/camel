@@ -41,7 +41,7 @@ dependencies = [
 upgrade = false
 
 [project.dependency-groups]
-test = ["pytest>=7,<8", "mock>=5,<6", "pytest-asyncio>=0.23.0,<0.24"]
+test = ["pytest>=7,<10", "mock>=5,<6", "pytest-asyncio>=0.23.0,<0.24"]
 
 [project.optional-dependencies]
 dev = [
@@ -49,7 +49,7 @@ dev = [
     "mypy>=1.5.1,<2",
     "toml>=0.10.2",
     "pre-commit>=3,<4",
-    "pytest>=7,<8",
+    "pytest>=7,<10",
     "pytest-cov>=4,<5",
     "pytest-asyncio>=0.23.0,<0.24",
     "setuptools>=78.1.1,<79",
@@ -416,7 +416,7 @@ all = [
     "types-tqdm>=4.66.0,<5",
     "types-requests>=2.31.0,<3",
     "types-setuptools>=75.8.0,<76",
-    "pytest>=7,<8",
+    "pytest>=7,<10",
     "pytest-cov>=4,<5",
     "pytest-asyncio>=0.23.0,<0.24",
     "setuptools>=78.1.1,<79",
