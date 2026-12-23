@@ -15,7 +15,7 @@ permissions:
 jobs:
   minimal-dependency:
     name: Minimal dependency check
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
 
     steps:
       - name: Harden the runner (Audit all outbound calls)

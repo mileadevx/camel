@@ -23,7 +23,7 @@ permissions:
 jobs:
   pytest_apps:
 
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
 
     steps:
     - name: Harden the runner (Audit all outbound calls)
@@ -48,7 +48,7 @@ jobs:
 
   pytest_examples:
 
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
 
     steps:
     - name: Harden the runner (Audit all outbound calls)
