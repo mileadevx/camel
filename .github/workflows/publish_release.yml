@@ -13,7 +13,7 @@ permissions:
 jobs:
   build-and-publish-pypi:
     name: Build and publish to PyPI
-    runs-on: [self-hosted, linux, x64]
+    runs-on: ${{ vars.CI_LINUX_RUNNER || 'ubuntu-latest' }}
     permissions:
       contents: write
 
@@ -61,7 +61,7 @@ jobs:
 
   create-release:
     name: Create GitHub Release
-    runs-on: [self-hosted, linux, x64]
+    runs-on: ${{ vars.CI_LINUX_RUNNER || 'ubuntu-latest' }}
     needs: build-and-publish-pypi
     permissions:
       contents: write
@@ -99,7 +99,7 @@ jobs:
           files: dist/*
 
   build-and-publish-image:
-    runs-on: [self-hosted, linux, x64]
+    runs-on: ${{ vars.CI_LINUX_RUNNER || 'ubuntu-latest' }}
     permissions:
       contents: read
       packages: write
